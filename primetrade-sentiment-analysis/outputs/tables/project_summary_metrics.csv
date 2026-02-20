@@ -1,0 +1,2 @@
+sentiment_rows,sentiment_cols,trader_rows,trader_cols,merged_rows,merged_cols,accounts,date_start,date_end,fear_mean_pnl,greed_mean_pnl,high_lev_loss_ratio_fear_vs_greed,pnl_vol_ratio_fear_vs_greed,frequent_win_rate,infrequent_win_rate,consistent_win_rate,inconsistent_win_rate,logistic_accuracy
+2644,4,211224,17,211218,27,32,2023-05-01,2025-05-01,49.21207744310824,53.88228122956974,1.1769500849602805,1.014239124550611,0.4165555590660643,0.39538923399354264,0.419229293006832,0.3984039136235608,0.5780089512519656

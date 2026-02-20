@@ -1,0 +1,11 @@
+Classification,frequency_segment,mean,count
+Extreme Fear,Frequent,22.41332727493323,13105
+Extreme Fear,Infrequent,53.69301923471971,8295
+Extreme Greed,Frequent,66.8044098849909,32980
+Extreme Greed,Infrequent,73.01224652966343,7012
+Fear,Frequent,28.038290342401478,43265
+Fear,Infrequent,115.44684524973077,18572
+Greed,Frequent,30.908187533074532,38640
+Greed,Infrequent,81.95463488579267,11663
+Neutral,Frequent,30.723413635849994,30265
+Neutral,Infrequent,48.92555745330818,7421
